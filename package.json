@@ -1,0 +1,1 @@
+{"name":"seo-analyzer-demo","version":"1.0.0","type":"module","private":true,"engines":{"node":">=22.5"},"scripts":{"start":"node --no-warnings server.mjs"}}
